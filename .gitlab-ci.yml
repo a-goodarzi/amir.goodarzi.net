@@ -5,6 +5,7 @@ variables:
 
 test:
   script:
+  - cd blog
   - hugo
   except:
   - master
