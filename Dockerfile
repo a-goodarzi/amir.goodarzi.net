@@ -1,4 +1,4 @@
-FROM golang:1.17-alpine AS build
+FROM golang:1.16-alpine AS build
 #   docker build --build-arg HUGO_BUILD_TAGS=extended .
 ARG HUGO_BUILD_TAGS
 ARG CGO=1
