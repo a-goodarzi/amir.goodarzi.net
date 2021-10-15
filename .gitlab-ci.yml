@@ -1,4 +1,4 @@
-image: registry.gitlab.com/pages/hugo:0.80.0
+image: klakegg/hugo
 stages:
   - test
   - deploy
