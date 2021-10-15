@@ -7,8 +7,6 @@ test:
   script:
   - cd blog
   - hugo
-  except:
-  - master
 
 pages:
   script:
@@ -18,5 +16,5 @@ pages:
     paths:
     - public
   only:
-  - master
+  - main
 
