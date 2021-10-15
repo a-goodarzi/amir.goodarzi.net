@@ -1,4 +1,4 @@
-image: klakegg/hugo
+image: klakegg/hugo:latest-ext
 stages:
   - test
   - deploy
