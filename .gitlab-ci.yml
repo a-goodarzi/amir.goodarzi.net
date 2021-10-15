@@ -14,9 +14,11 @@ pages:
   stage: deploy
   script:
   - hugo
+  - ls
+  - ls public
   artifacts:
     paths:
-    - hugo
+    - public
   only:
   - main
 
