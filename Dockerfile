@@ -6,10 +6,10 @@ ENV CGO_ENABLED=${CGO}
 ENV GOOS=linux
 ENV GO111MODULE=on
 WORKDIR /go/src/github.com/gohugoio/hugo
-COPY . /go/src/github.com/gohugoio/hugo/
 RUN apk update && \
-    apk add --no-cache gcc g++ musl-dev && \
+    apk add --no-cache gcc g++ musl-dev git&& \
     go get github.com/magefile/mage
+RUN git clone  https://github.com/gohugoio/hugo.git .
 RUN mage hugo && mage install
 FROM alpine:latest
 COPY --from=build /go/bin/hugo /usr/bin/hugo
