@@ -1,9 +1,11 @@
-image: registry.gitlab.com/pages/hugo:latest
+image: registry.gitlab.com/pages/hugo/hugo_extended
+
 stages:
   - test
   - deploy
 variables:
   GIT_SUBMODULE_STRATEGY: recursive
+
 
 test:
   stage: test
