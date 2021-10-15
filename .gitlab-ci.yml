@@ -1,20 +1,22 @@
 image: registry.gitlab.com/pages/hugo:latest
-
+stages:
+  - test
+  - deploy
 variables:
   GIT_SUBMODULE_STRATEGY: recursive
 
 test:
+  stage: test
   script:
-  - cd blog
   - hugo
 
 pages:
+  stage: deply
   script:
-  - cd blog
   - hugo
   artifacts:
     paths:
-    - hugo/public
+    - hugo
   only:
   - main
 
