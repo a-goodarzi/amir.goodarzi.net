@@ -11,7 +11,7 @@ test:
   - hugo
 
 pages:
-  stage: deply
+  stage: deploy
   script:
   - hugo
   artifacts:
