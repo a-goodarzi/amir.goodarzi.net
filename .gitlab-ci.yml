@@ -1,31 +1,18 @@
+image: registry.gitlab.com/pages/hugo_extended:latest
+
 stages:
-  - build
   - test
   - deploy
 variables:
   GIT_SUBMODULE_STRATEGY: recursive
-  REPOSITORY: $CI_REGISTRY/a-goodarzi/blog
 
-build-docker:
-  image: docker:latest
-  services:
-    - docker:dind
-  stage: build
-  before_script:
-    - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
-  script:
-    - docker build -f Dockerfile --build-arg HUGO_BUILD_TAGS=extended -t $REPOSITORY:latest .
-    - docker push $REPOSITORY:latest
-  when: manual
 
 test:
-  image: $CI_REGISTRY/a-goodarzi/blog:latest
   stage: test
   script:
   - hugo
 
 pages:
-  image: $CI_REGISTRY/a-goodarzi/blog:latest
   stage: deploy
   script:
   - hugo
