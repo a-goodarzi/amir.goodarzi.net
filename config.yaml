@@ -42,8 +42,8 @@ params:
         subtitle: Husband, Dad, DevOps - SRE, Developer, Part time gamer
         avatar:
             enabled: true
-            local: true
-            src: img/me.png
+            local: false
+            src: https://www.gravatar.com/avatar/420ee8fc6f0bde5383adbb551e8902a7?s=400
 
     article:
         math: false
