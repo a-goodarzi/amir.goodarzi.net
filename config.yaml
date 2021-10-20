@@ -43,7 +43,7 @@ params:
         avatar:
             enabled: true
             local: true
-            src: avatar.png
+            src: img/me.png
 
     article:
         math: false
