@@ -15,7 +15,6 @@ test:
 pages:
   stage: deploy
   script:
-  - git submodule update --init --recursive
   - hugo
   - ls
   - ls public
