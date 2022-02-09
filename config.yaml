@@ -2,13 +2,13 @@ baseurl: https://goodarzi.net
 languageCode: en-us
 theme: hugo-theme-stack
 paginate: 5
-title: Goodi's blog
+title: Amir's Blog
 
 # Change it to your Disqus shortname before using
-disqusShortname: hugo-theme-stack
+disqusShortname: goodarzi
 
 # GA Tracking ID
-googleAnalytics:
+#googleAnalytics: G-D1K7M1CS3C
 
 # Theme i18n support
 # Available values: en, fr, id, ja, ko, pt-br, zh-cn, es, de, nl, it
@@ -30,8 +30,8 @@ params:
     favicon:
 
     footer:
-        since: 2021
-        customText: woodooo
+        since: 2022
+#        customText:
 
     dateFormat:
         published: Jan 02, 2006
@@ -39,7 +39,7 @@ params:
 
     sidebar:
         emoji: 🍥
-        subtitle: Husband, Dad, DevOps - SRE, Developer, Part time gamer
+        subtitle: Husband, Dad, DevOps, Developer, Part time gamer
         avatar:
             enabled: true
             local: false
@@ -51,14 +51,14 @@ params:
         readingTime: true
         license:
             enabled: true
-            default: Licensed under CC BY-NC-SA 4.0
+            default: Licensed under CC BY-SA 4.0
 
     comments:
         enabled: true
         provider: disqus
 
         disqusjs:
-            shortname:
+            shortname: goodarzi
             apiUrl:
             apiKey:
             admin:
@@ -141,7 +141,7 @@ params:
     opengraph:
         twitter:
             # Your Twitter username
-            site: goodarzi_ah
+            site: ah_goodarzi
 
             # Available values: summary, summary_large_image
             card: summary_large_image
@@ -157,7 +157,7 @@ params:
         toggle: true
 
         # Available values: auto, light, dark
-        default: auto
+        default: dark
 
     imageProcessing:
         cover:
@@ -178,7 +178,25 @@ menu:
           params:
               ### For demonstration purpose, the home link will be open in a new tab
               newTab: true
+              icon: home
+    social:
+        - identifier: github
+          name: GitHub
+          url: https://github.com/a-goodarzi
+          params:
+              icon: brand-github
 
+        - identifier: twitter
+          name: Twitter
+          url: https://twitter.com/goodarzi_ah
+          params:
+              icon: brand-twitter
+#
+#        - identifier: linkedin
+#          name: linkedin
+#          url: https://twitter.com/goodarzi_ah
+#          params:
+#              icon: brand-linkedin
 related:
     includeNewer: true
     threshold: 60
@@ -198,7 +216,12 @@ markup:
     tableOfContents:
         endLevel: 4
         ordered: true
-        startLevel: 2
+        startLevel: 1
     highlight:
         noClasses: false
-
+        codeFences: true
+        guessSyntax: true
+        lineNoStart: 1
+        lineNos: true
+        lineNumbersInTable: true
+        tabWidth: 4
