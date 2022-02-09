@@ -1,6 +1,6 @@
 baseurl: https://goodarzi.net
 languageCode: en-us
-theme: hugo-theme-stack
+theme: theme
 paginate: 5
 title: Amir's Blog
 
@@ -8,7 +8,7 @@ title: Amir's Blog
 disqusShortname: goodarzi
 
 # GA Tracking ID
-googleAnalytics: G-D1K7M1CS3C
+#googleAnalytics: G-D1K7M1CS3C
 
 
 # Theme i18n support
