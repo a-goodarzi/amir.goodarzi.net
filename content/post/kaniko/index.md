@@ -1,5 +1,5 @@
 ---
-title: Create secure and fast Docker images with Kaniko
+title: Create Docker images secure and fast with Kaniko
 date: 2022-02-10T03:29:25+03:30
 image: "Kaniko-Logo.png"
 published: true
