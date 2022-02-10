@@ -3,7 +3,6 @@ title: Secure and fast Docker image creation with Kaniko"
 date: 2022-02-10T03:29:25+03:30
 image: "Kaniko-Logo.png"
 published: true
-draft: false
 
 description: "Tests and results of my tests on building docker images using Kaniko and its effect on pipeline security and speed"
 
