@@ -43,7 +43,7 @@ params:
         - post
     featuredImageField: image
     rssFullContent: true
-    favicon: me.png
+    favicon: favicon.ico
 
     footer:
         since: 2022
