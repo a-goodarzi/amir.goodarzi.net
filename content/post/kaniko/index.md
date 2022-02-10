@@ -4,7 +4,7 @@ date: 2022-02-10T03:29:25+03:30
 image: "Kaniko-Logo.png"
 published: true
 
-description: "Tests and results of my tests on building docker images using Kaniko and its effect on pipeline security and speed"
+description: "Tests and results of it on building docker images using Kaniko and its effect on pipeline security and speed"
 
 categories: [
 "DevOps",
