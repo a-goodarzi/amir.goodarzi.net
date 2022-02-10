@@ -3,7 +3,22 @@ languageCode: en-us
 theme: theme
 paginate: 5
 title: Amir's Blog
+author:
+    name: AmirHossein Goodarzi
+copyright: This work is licensed under a Creative Commons Attribution-ShareAlike 4.0
+    International License.
 
+
+sitemap:
+    changefreq: monthly
+    filename: sitemap.xml
+    priority: 0.5
+
+
+enableEmoji: true
+enableGitInfo: true
+#enableRobotsTXT: true
+canonifyURLs: true
 # Change it to your Disqus shortname before using
 disqusShortname: goodarzi
 
