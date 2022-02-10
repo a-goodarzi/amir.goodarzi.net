@@ -14,8 +14,6 @@ categories: [
 tags: [
 "Kaniko",
 "Docker",
-"CI",
-"CD",
 "CI/CD",
 "Kubernetes"
 ]
