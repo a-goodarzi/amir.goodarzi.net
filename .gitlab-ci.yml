@@ -6,6 +6,8 @@ stages:
 variables:
   GIT_SUBMODULE_STRATEGY: recursive
 
+before_script:
+  - apk add --update --no-cache git
 
 test:
   stage: test
