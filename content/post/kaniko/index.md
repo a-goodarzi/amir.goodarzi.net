@@ -171,7 +171,7 @@ Here is the complete command I use:
 # Conclusion
 ## Notes
 ### Notes on Prodction
-This was applied to staging, development, and other environments other than production. It may take up to six months to fully adopt this method and tools. Therefore, if you wish to implement this, make sure you have tested everything and no complex issues like security issues appear and harm your production. Thus, it is a stable and perfect tool. Use at your own risk.
+This was applied to staging, development, and other environments other than production. It may take up to six months to fully adopt this method and tools. Therefore, if you wish to implement this, make sure you have tested everything and no complex issues like security issues appear and harm your production. Thus, it is a stable and perfect tool, Use at your own risk.
 
 ### Other notes
 The goal of this post is to help you improve the performance and security of your Docker build pipelines.
