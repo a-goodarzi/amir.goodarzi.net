@@ -132,15 +132,15 @@ params:
             emitMetadata: 0
 
         gitalk:
-            owner: 
-            admin:  
-            repo: 
-            clientID: 
-            clientSecret: 
-        
+            owner:
+            admin:
+            repo:
+            clientID:
+            clientSecret:
+
         cusdis:
-            host: 
-            id: 
+            host:
+            id:
 
     widgets:
         enabled:
@@ -207,7 +207,12 @@ menu:
           url: https://twitter.com/ah_goodarzi
           params:
               icon: brand-twitter
-#
+        - identifier: mastodon
+          name: Mastodon
+          url: https://mastodon.social/@goodarzi_ah
+          params:
+              icon: brand-mastodon
+
 #        - identifier: linkedin
 #          name: linkedin
 #          url: https://twitter.com/goodarzi_ah
