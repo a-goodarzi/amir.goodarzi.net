@@ -7,10 +7,12 @@ aliases:
   - about-hugo
   - contact
 lastmod: '2022-01-29'
-menu:
-    main: 
-        weight: -90
-        pre: user
+menu: 
+    main:
+        name: About
+        weight: -80
+        params:
+            icon: about
 ---
 
 [//]: # (Written in Go, Hugo is an open source static site generator available under the [Apache Licence 2.0.]&#40;https://github.com/gohugoio/hugo/blob/master/LICENSE&#41; Hugo supports TOML, YAML and JSON data file types, Markdown and HTML content files and uses shortcodes to add rich content. Other notable features are taxonomies, multilingual mode, image processing, custom output formats, HTML/CSS/JS minification and support for Sass SCSS workflows.)
