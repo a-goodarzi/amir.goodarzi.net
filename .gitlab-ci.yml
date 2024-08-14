@@ -3,26 +3,30 @@ image: registry.gitlab.com/pages/hugo/hugo_extended:latest
 stages:
   - test
   - deploy
+
 variables:
   GIT_SUBMODULE_STRATEGY: recursive
 
 before_script:
-  - apk add --update --no-cache git
+  - apk add --update --no-cache git nodejs npm
+  - npm install -g markdownlint-cli
+  - git submodule update --init --recursive
 
 test:
   stage: test
   script:
-  - hugo
+    - hugo
+    - markdownlint content/
+    - hugo --buildDrafts --buildFuture
 
 pages:
   stage: deploy
   script:
-  - hugo
-  - ls
-  - ls public
+    - hugo --gc --minify
+    - ls
+    - ls public
   artifacts:
     paths:
     - public
   only:
   - main
-

@@ -1,6 +1,6 @@
 baseurl: https://goodarzi.net
 languageCode: en-us
-theme: theme
+theme: hugo-theme-stack
 paginate: 5
 title: Amir's Blog
 author:
@@ -202,22 +202,7 @@ menu:
           params:
               icon: brand-github
 
-        - identifier: twitter
-          name: Twitter
-          url: https://twitter.com/ah_goodarzi
-          params:
-              icon: brand-twitter
-        - identifier: mastodon
-          name: Mastodon
-          url: https://mastodon.social/@goodarzi_ah
-          params:
-              icon: brand-mastodon
 
-#        - identifier: linkedin
-#          name: linkedin
-#          url: https://twitter.com/goodarzi_ah
-#          params:
-#              icon: brand-linkedin
 related:
     includeNewer: true
     threshold: 60
