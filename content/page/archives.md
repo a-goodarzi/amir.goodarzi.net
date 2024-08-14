@@ -3,8 +3,10 @@ title: "Archives"
 date: 2022-01-28
 layout: "archives"
 slug: "archives"
-menu:
+menu: 
     main:
+        name: Archives
         weight: -70
-        pre: archives
+        params:
+            icon: archive
 ---

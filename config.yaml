@@ -38,7 +38,7 @@ permalinks:
     post: /posts/:slug/
     page: /:slug/
 
-params:
+Params:
     mainSections:
         - post
     featuredImageField: image
@@ -54,6 +54,7 @@ params:
         lastUpdated: Jan 02, 2006 15:04 MST
 
     sidebar:
+        compact: false
         emoji: 🍥
         subtitle: Husband, Dad, DevOps, Developer, Part time gamer
         avatar:
@@ -143,16 +144,18 @@ params:
             id:
 
     widgets:
-        enabled:
-            - search
-            - archives
-            - tag-cloud
-
-        archives:
+      homepage: 
+        - type: search 
+        - type: categories 
+          params: 
             limit: 10
-
-        tagCloud:
+        - type: archives 
+          params: 
             limit: 10
+        - type: tag-cloud 
+      page: 
+        - type: toc 
+
 
     opengraph:
         twitter:
@@ -190,7 +193,7 @@ menu:
           name: Home
           url: /
           weight: -100
-          pre: home
+          icon: home
           params:
               ### For demonstration purpose, the home link will be open in a new tab
               newTab: false
@@ -201,7 +204,21 @@ menu:
           url: https://github.com/a-goodarzi
           params:
               icon: brand-github
-
+        - identifier: gitlab
+          name: GitLab
+          url: https://gitlab.com/a-goodarzi
+          params:
+              icon: brand-gitlab
+        - identifier: mastodon
+          name: Mastodon
+          url: https://mastodon.social/@goodarzi_ah
+          params:
+              icon: brand-mastodon
+        - identifier: linkedin
+          name: Linkedin
+          url: https://www.linkedin.com/in/amirhosseingoodarzi/
+          params:
+              icon: brand-linkedin
 
 related:
     includeNewer: true

@@ -5,8 +5,10 @@ layout: "search"
 outputs:
     - html
     - json
-menu:
+menu: 
     main:
+        name: Search
         weight: -60
-        pre: search
+        params:
+            icon: Search
 ---
