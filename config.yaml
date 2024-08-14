@@ -1,6 +1,6 @@
 baseurl: https://goodarzi.net
 languageCode: en-us
-theme: theme
+theme: hugo-theme-stack
 paginate: 5
 title: Amir's Blog
 author:
