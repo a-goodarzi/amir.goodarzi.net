@@ -17,7 +17,7 @@ test:
   script:
     - hugo
     - markdownlint content/
-    - hugo --validate
+    - hugo --buildDrafts --buildFuture
 
 pages:
   stage: deploy
