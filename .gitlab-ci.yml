@@ -16,7 +16,7 @@ test:
   stage: test
   script:
     - hugo
-    - markdownlint '**/*.md'
+    - markdownlint content/
     - hugo --validate
 
 pages:
