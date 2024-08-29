@@ -17,13 +17,13 @@ sitemap:
 
 enableEmoji: true
 enableGitInfo: true
-#enableRobotsTXT: true
+enableRobotsTXT: true
 canonifyURLs: true
 # Change it to your Disqus shortname before using
 disqusShortname: goodarzi
 
 # GA Tracking ID
-#googleAnalytics: G-D1K7M1CS3C
+googleAnalytics: G-P42NN1N1WS
 
 
 # Theme i18n support
