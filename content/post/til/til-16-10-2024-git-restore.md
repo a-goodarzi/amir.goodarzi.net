@@ -32,3 +32,7 @@ git restore --source=main -- main.tf
 ```
 
 * git-restore [documentation](https://git-scm.com/docs/git-restore)
+* Cover image is licensed with [ Creative Commons Attribution 3.0
+  Unported](https://creativecommons.org/licenses/by/3.0/deed.en)
+  and [source](https://commons.wikimedia.org/wiki/File:Git-logo.svg)
+  
