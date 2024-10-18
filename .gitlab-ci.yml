@@ -1,3 +1,6 @@
+image:
+  name: golang:1.23.2-bookworm
+
 variables:
   DART_SASS_VERSION: 1.79.2
   HUGO_VERSION: 0.134.2
@@ -7,25 +10,37 @@ variables:
   GIT_SUBMODULE_STRATEGY: recursive
   TZ: Europe/Berlin
 
-image:
-  name: golang:1.22.1-bookworm
+stages:
+  - test
+  - deploy
+
+before_script:
+  - apt-get update
+  - apt-get install -y brotli
+  - curl -LJO https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz
+  - tar -xf dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz
+  - cp -r dart-sass/ /usr/local/bin
+  - rm -rf dart-sass*
+  - export PATH=/usr/local/bin/dart-sass:$PATH
+  - curl -LJO https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb
+  - apt-get install -y ./hugo_extended_${HUGO_VERSION}_linux-amd64.deb
+  - rm hugo_extended_${HUGO_VERSION}_linux-amd64.deb
+  - curl -fsSL https://deb.nodesource.com/setup_${NODE_VERSION} | bash -
+  - apt-get install -y nodejs
+  - "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
+  - git submodule update --init --recursive
+  - ls themes/
+
+test:
+  stage: test
+  script:
+    - hugo
+    # - markdownlint content/
+    - hugo --buildDrafts --buildFuture
 
 pages:
   stage: deploy
   script:
-    - apt-get update
-    - apt-get install -y brotli
-    - curl -LJO https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz
-    - tar -xf dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz
-    - cp -r dart-sass/ /usr/local/bin
-    - rm -rf dart-sass*
-    - export PATH=/usr/local/bin/dart-sass:$PATH
-    - curl -LJO https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb
-    - apt-get install -y ./hugo_extended_${HUGO_VERSION}_linux-amd64.deb
-    - rm hugo_extended_${HUGO_VERSION}_linux-amd64.deb
-    - curl -fsSL https://deb.nodesource.com/setup_${NODE_VERSION} | bash -
-    - apt-get install -y nodejs
-    - "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
     - hugo --gc --minify
     - find public -type f -regex '.*\.\(css\|html\|js\|txt\|xml\)$' -exec gzip -f -k {} \;
     - find public -type f -regex '.*\.\(css\|html\|js\|txt\|xml\)$' -exec brotli -f -k {} \;
