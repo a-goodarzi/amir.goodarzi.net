@@ -8,9 +8,13 @@ variables:
   GIT_SUBMODULE_STRATEGY: recursive
 
 before_script:
-  - apk add --update --no-cache git nodejs npm
+  - apk add --update --no-cache git nodejs npm curl bash 
   - npm install -g markdownlint-cli
   - git submodule update --init --recursive
+  - hugo mod init gitlab.com/pages/hugo --config config-init.toml
+  - hugo mod get -u github.com/a-goodarzi/WeLoveIt.git
+
+
 
 test:
   stage: test
