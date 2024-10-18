@@ -1,3 +1,3 @@
-module github.com/a-goodarzi/WeLoveIt
+module gitlab.com/pages/hugo
 
 go 1.23.2
