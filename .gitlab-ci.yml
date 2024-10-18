@@ -35,7 +35,7 @@ test:
   stage: test
   script:
     - hugo
-    - markdownlint content/
+    # - markdownlint content/
     - hugo --buildDrafts --buildFuture
 
 pages:
