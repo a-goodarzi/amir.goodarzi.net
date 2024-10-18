@@ -29,7 +29,7 @@ before_script:
   - apt-get install -y nodejs
   - "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
   - git submodule update --init --recursive
-  - ls
+  - ls themes/
 
 test:
   stage: test
