@@ -1,7 +1,9 @@
 ---
 title: About me
 description:
-date: '2022-01-28'
+# date: '2022-01-28'
+draft: true
+# published: false
 aliases:
   - about-us
   - about-hugo
