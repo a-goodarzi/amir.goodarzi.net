@@ -1,0 +1,3 @@
+[submodule "themes/WeloveIt"]
+	path = themes/WeloveIt
+	url = https://github.com/a-goodarzi/WeLoveIt.git
