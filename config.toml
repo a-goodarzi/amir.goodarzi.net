@@ -508,13 +508,13 @@ ignoreErrors = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
       id = ""
 
   # Cookie consent config
-  [params.cookieconsent]
-    enable = true
-    # text strings used for Cookie consent banner
-    [params.cookieconsent.content]
-      message = ""
-      dismiss = ""
-      link = ""
+  # [params.cookieconsent]
+  #   enable = true
+  #   # text strings used for Cookie consent banner
+  #   [params.cookieconsent.content]
+  #     message = ""
+  #     dismiss = ""
+  #     link = ""
 
   # CDN config for third-party library files
   [params.cdn]
