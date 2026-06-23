@@ -1,5 +1,5 @@
-module gitlab.com/pages/hugo
+module github.com/a-goodarzi/amir.goodarzi.net
 
 go 1.23.2
 
-require github.com/a-goodarzi/WeLoveIt v0.0.0-20241018085814-4f7b85de496d // indirect
+require github.com/a-goodarzi/WeLoveIt v0.0.0-20260623000441-a169fe3f7458 // indirect
