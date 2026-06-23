@@ -2,7 +2,7 @@
   [[module.imports]]
     path = "github.com/a-goodarzi/WeLoveIt"
 
-baseURL = "https://goodarzi.net"
+baseURL = "https://amir.goodarzi.net"
 theme = "WeLoveIt"
 
 title = "Amir's blog"
