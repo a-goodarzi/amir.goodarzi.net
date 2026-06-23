@@ -643,14 +643,6 @@ ignoreErrors = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
         name = "Categories"
         url = "/categories/"
         title = ""
-      [[languages.en.menu.main]]
-        weight = 3
-        identifier = "farsi"
-        pre = ""
-        post = ""
-        name = "فارسی"
-        url = "/fa/"
-        title = ""
       # [[languages.en.menu.main]]
       #   weight = 4
       #   identifier = "documentation"
@@ -753,14 +745,6 @@ ignoreErrors = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
         name = "دسته‌بندی‌ها"
         url = "/fa/categories/"
         title = ""
-      [[languages.fa.menu.main]]
-        weight = 4
-        identifier = "english"
-        pre = ""
-        post = ""
-        name = "English"
-        url = "https://goodarzi.net"
-        title = ""
       # [[languages.fa.menu.main]]
       #   weight = 4
       #   identifier = "documentation"
@@ -811,6 +795,84 @@ ignoreErrors = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
         name = "بلاگ امیر"
 
       [languages.fa.params.social]
+
+  [languages.de]
+    weight = 3
+    locale = "de"
+    label = "Deutsch"
+    title = "Amirs Blog"
+    hasCJKLanguage = false
+    direction = "ltr"
+    copyright = "Diese Arbeit ist lizenziert unter einer Creative Commons Namensnennung-NichtKommerziell 4.0 International Lizenz."
+    [languages.de.menu]
+      [[languages.de.menu.main]]
+        weight = 1
+        identifier = "home"
+        pre = ""
+        post = ""
+        name = "Startseite"
+        url = "/de/"
+        title = ""
+      [[languages.de.menu.main]]
+        weight = 2
+        identifier = "posts"
+        pre = ""
+        post = ""
+        name = "Beiträge"
+        url = "/de/posts/"
+        title = ""
+      [[languages.de.menu.main]]
+        weight = 3
+        identifier = "tags"
+        pre = ""
+        post = ""
+        name = "Tags"
+        url = "/de/tags/"
+        title = ""
+      [[languages.de.menu.main]]
+        weight = 4
+        identifier = "categories"
+        pre = ""
+        post = ""
+        name = "Kategorien"
+        url = "/de/categories/"
+        title = ""
+      [[languages.de.menu.main]]
+        weight = 6
+        identifier = "github"
+        pre = "<i class='fab fa-github fa-fw' aria-hidden='true'></i>"
+        post = ""
+        name = ""
+        url = "https://github.com/a-goodarzi"
+        title = "GitHub"
+    [languages.de.params]
+      [languages.de.params.author]
+        name = "Amir"
+        link = "https://goodarzi.net"
+      [languages.de.params.search]
+        enable = true
+        type = "lunr"
+        contentLength = 4000
+        placeholder = ""
+        maxResultLength = 10
+        snippetLength = 30
+        highlightTag = "em"
+        absoluteURL = false
+      [languages.de.params.home]
+        rss = 10
+        [languages.de.params.home.profile]
+          enable = true
+          typeit = true
+          social = true
+          disclaimer = ""
+      [languages.de.params.header.title]
+        logo = ""
+        name = "Amirs Blog"
+      [languages.de.params.social]
+        GitHub = "a-goodarzi"
+        Email = "amir@goodarzi.net"
+        RSS = true
+
   [params.consent]
     enabled = true
     [[params.consent.items]]

@@ -1,0 +1,17 @@
+// Language items in the menu bar
+.lang-sep {
+  padding: 0 2px;
+  opacity: 0.35;
+  font-weight: 400;
+  user-select: none;
+}
+
+a.menu-item.lang-item {
+  font-weight: 700;
+  padding: 0 4px;
+
+  &.active {
+    color: var(--color-accent, #2d96bd);
+    border-bottom: 2px solid currentColor;
+  }
+}
